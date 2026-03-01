@@ -1,0 +1,37 @@
+body {
+	color: #777D9B;
+	text-align: center;
+	font-family: "Orbitron", sans-serif;
+	margin: 0;
+}
+
+#hero {
+	background-size: cover;
+	background-image: url("./images/universe.webp");
+	padding: 10px 0 75px 0;
+}
+
+
+
+.button {
+	padding: 5px 15px;
+	font-size: 18px;
+	border: none;
+	background: white;
+	font-family: inherit;
+	color: #777D9B;
+	font-weight: bold;
+}
+
+
+.cta {
+	border-bottom: 4px solid white;
+}
+
+#main-logo {
+	width: 100px;
+}
+
+#shadow {
+	text-shadow: 0 0 4px black;
+}
